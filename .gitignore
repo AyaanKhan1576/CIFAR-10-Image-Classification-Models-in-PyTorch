@@ -1,0 +1,13 @@
+data/
+checkpoints/
+
+# Model and export artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Notebook and Python cache files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
